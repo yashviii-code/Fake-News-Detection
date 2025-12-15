@@ -1,0 +1,1 @@
+The goal of this project was to build and evaluate a machine learning model capable of accurately classifying news articles as "REAL" or "FAKE" based on their text content. The project involved data cleaning, feature engineering, and a comparative analysis of multiple classification algorithms to identify the best-performing model.
